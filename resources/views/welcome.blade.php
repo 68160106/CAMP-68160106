@@ -1,71 +1,25 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Workshop#HTML-FORM</title>
-    <link rel="stylesheet" href="css/mycss.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
-
 <body>
-    <style>
-        h1 {
-            color: green;
-        }
-    </style>
-    <form action="#" method="get">
-        <table>
-            <tr>
-                <td>
-                    ชื่อ
-                </td>
-                <td>
-                    <input type="text">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    สกุล
-                </td>
-                <td>
-                    <input type="text">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    วัน/เดือน/ปีเกิด
-                </td>
-                <td>
-                    <input type="date">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    อายุ
-                </td>
-                <td>
-                    <input type="text">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    เพศ
-                </td>
-                <td>
-                    <input type="radio">
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    รูป
-                </td>
-                <td>
-                    <input type="tel">
-                </td>
-            </tr>
+    we edit on github.com
+    <h1>My profile</h1>
+    <p>Name : Panupong Wisut</p>
+    <p>My hobby</p>
+    <ul>
+        <li>Sleep</li>
+        <li>Coding</li>
+        <li>Snooker</li>
 
-
-
-        </table>
-    </form>
+    <p>My skill</p>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Javascript</li>
+    </ul>
 </body>
-
 </html>
