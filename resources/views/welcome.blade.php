@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <title>Workshop#HTML-FORM</title>
-    <!-- เรียกใช้ฟอนต์ภาษาไทยสวยๆ จาก Google Fonts -->
+    
     <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/mycss.css" />
     <style>
-        /* 1. แก้ Font และ 2. จัดฟอร์มให้อยู่ตรงกลางจอ */
+       
         body {
             font-family: 'Sarabun', sans-serif;
             display: flex;
@@ -19,7 +19,7 @@
             background-color: #f4f4f9;
         }
 
-        /* ตกแต่งกรอบของฟอร์มให้ดูสะอาดตา */
+       
         .form-container {
             background-color: #ffffff;
             padding: 30px 40px;
@@ -33,7 +33,7 @@
             margin-top: 0;
         }
 
-        /* จัดระยะห่างภายในตาราง */
+       
         table {
             border-spacing: 10px;
         }
@@ -42,7 +42,7 @@
             vertical-align: top;
         }
 
-        /* ให้ input/textarea/select ใช้ฟอนต์เดียวกับหน้าเว็บ */
+       
         input,
         textarea,
         select {
@@ -50,7 +50,7 @@
             font-size: 14px;
         }
 
-        /* จัดปุ่ม Reset และ Submit */
+       
         .button-row {
             padding-top: 15px;
         }
